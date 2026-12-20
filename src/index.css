@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme {
+  --color-royal-red: #B50912;
+  --color-royal-red-dark: #8B060D;
+  --color-royal-red-deep: #5F0409;
+  --color-gold: #F7C928;
+  --color-gold-deep: #D4A106;
+  --color-gold-soft: #FFF8DD;
+  --color-obsidian: #171313;
+  --color-charcoal: #241E1E;
+  --color-cream: #FFF9EF;
+  --color-muted-grey: #554D4D;
+
+  --font-heading: "Poppins", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-body: "Roboto", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-hindi: "Noto Sans Devanagari", "Poppins", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: #171313;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+    scroll-padding-top: 84px;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    text-wrap: balance;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #FDE047 0%, #F7C928 45%, #D99B0C 100%);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFE875 0%, #F7C928 55%, #E0A20B 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.royal-hero-bg {
+  background:
+    radial-gradient(circle at 82% 28%, rgba(247, 201, 40, 0.22) 0%, rgba(247, 201, 40, 0) 45%),
+    radial-gradient(circle at 15% 80%, rgba(23, 19, 19, 0.55) 0%, rgba(23, 19, 19, 0) 55%),
+    linear-gradient(125deg, #7A050B 0%, #B50912 52%, #2B0A0C 100%);
+}
+
+@keyframes subtleSteam {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translateY(-42px) scale(1.25);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .animate-steam-1 {
+    animation: subtleSteam 3.8s ease-out infinite;
+  }
+  .animate-steam-2 {
+    animation: subtleSteam 4.4s ease-out 1.2s infinite;
+  }
+  .animate-steam-3 {
+    animation: subtleSteam 3.5s ease-out 2.1s infinite;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

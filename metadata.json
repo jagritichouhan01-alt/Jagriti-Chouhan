@@ -1,0 +1,6 @@
+{
+  "name": "Rajveer Momos",
+  "description": "Enjoy delicious, fresh and hygienic momos at Rajveer Momos, City Centre, Dhanbad, Jharkhand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
